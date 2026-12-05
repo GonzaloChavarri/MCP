@@ -4,6 +4,9 @@
   "main": "src/index.ts",
   "compatibility_date": "2026-07-02",
   "compatibility_flags": ["nodejs_compat"],
+  "routes": [
+    { "pattern": "mcp.chavarri.org", "custom_domain": true }
+  ],
   "observability": {
     "enabled": true
   }
