@@ -1,0 +1,378 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "first_name": "Ava",
+      "last_name": "Testman",
+      "email": "ava.testman@example.com",
+      "phone": "555-0101",
+      "address": "100 Example Ave",
+      "city": "Testville",
+      "postcode": "00001",
+      "ssn": "900-01-0001",
+      "department": "Engineering",
+      "title": "QA Engineer"
+    },
+    {
+      "id": 2,
+      "first_name": "Ben",
+      "last_name": "Sample",
+      "email": "ben.sample@example.com",
+      "phone": "555-0102",
+      "address": "42 Mockingbird Lane",
+      "city": "Faketown",
+      "postcode": "00002",
+      "ssn": "900-02-0002",
+      "department": "Sales",
+      "title": "Account Executive"
+    },
+    {
+      "id": 3,
+      "first_name": "Cara",
+      "last_name": "Demo",
+      "email": "cara.demo@example.com",
+      "phone": "555-0103",
+      "address": "7 Demo Street",
+      "city": "Sample City",
+      "postcode": "00003",
+      "ssn": "900-03-0003",
+      "department": "Finance",
+      "title": "Analyst"
+    },
+    {
+      "id": 4,
+      "first_name": "Dev",
+      "last_name": "Fiction",
+      "email": "dev.fiction@example.com",
+      "phone": "555-0104",
+      "address": "1 Placeholder Plaza",
+      "city": "Demo Heights",
+      "postcode": "00004",
+      "ssn": "900-04-0004",
+      "department": "Support",
+      "title": "Support Specialist"
+    },
+    {
+      "id": 5,
+      "first_name": "Elena",
+      "last_name": "Placeholder",
+      "email": "elena.placeholder@example.com",
+      "phone": "555-0105",
+      "address": "88 Sample Road",
+      "city": "Mockton",
+      "postcode": "00005",
+      "ssn": "900-05-0005",
+      "department": "Security",
+      "title": "Security Engineer"
+    },
+    {
+      "id": 6,
+      "first_name": "Finn",
+      "last_name": "Mock",
+      "email": "finn.mock@example.com",
+      "phone": "555-0106",
+      "address": "15 Fiction Court",
+      "city": "Placeholderville",
+      "postcode": "00006",
+      "ssn": "900-06-0006",
+      "department": "Marketing",
+      "title": "Marketing Manager"
+    },
+    {
+      "id": 7,
+      "first_name": "Gia",
+      "last_name": "Dummy",
+      "email": "gia.dummy@example.com",
+      "phone": "555-0107",
+      "address": "3 Prototype Way",
+      "city": "Dummyville",
+      "postcode": "00007",
+      "ssn": "900-07-0007",
+      "department": "Engineering",
+      "title": "Developer"
+    },
+    {
+      "id": 8,
+      "first_name": "Hugo",
+      "last_name": "Example",
+      "email": "hugo.example@example.com",
+      "phone": "555-0108",
+      "address": "24 Stub Terrace",
+      "city": "Exampleburg",
+      "postcode": "00008",
+      "ssn": "900-08-0008",
+      "department": "Sales",
+      "title": "Sales Engineer"
+    },
+    {
+      "id": 9,
+      "first_name": "Iris",
+      "last_name": "Sandbox",
+      "email": "iris.sandbox@example.com",
+      "phone": "555-0109",
+      "address": "9 Synthetic Blvd",
+      "city": "Fixture Falls",
+      "postcode": "00009",
+      "ssn": "900-09-0009",
+      "department": "Finance",
+      "title": "QA Engineer"
+    },
+    {
+      "id": 10,
+      "first_name": "Jax",
+      "last_name": "Fixture",
+      "email": "jax.fixture@example.com",
+      "phone": "555-0110",
+      "address": "61 Trial Drive",
+      "city": "Sandbox City",
+      "postcode": "00010",
+      "ssn": "900-10-0010",
+      "department": "Support",
+      "title": "Account Executive"
+    },
+    {
+      "id": 11,
+      "first_name": "Kira",
+      "last_name": "Specimen",
+      "email": "kira.specimen@example.com",
+      "phone": "555-0111",
+      "address": "100 Example Ave",
+      "city": "Testville",
+      "postcode": "ZZ1 1AA",
+      "ssn": "900-11-0011",
+      "department": "Security",
+      "title": "Analyst"
+    },
+    {
+      "id": 12,
+      "first_name": "Leo",
+      "last_name": "Prototype",
+      "email": "leo.prototype@example.com",
+      "phone": "555-0112",
+      "address": "42 Mockingbird Lane",
+      "city": "Faketown",
+      "postcode": "ZZ2 2BB",
+      "ssn": "900-12-0012",
+      "department": "Marketing",
+      "title": "Support Specialist"
+    },
+    {
+      "id": 13,
+      "first_name": "Mia",
+      "last_name": "Template",
+      "email": "mia.template@example.com",
+      "phone": "555-0113",
+      "address": "7 Demo Street",
+      "city": "Sample City",
+      "postcode": "TEST-01",
+      "ssn": "900-13-0013",
+      "department": "Engineering",
+      "title": "Security Engineer"
+    },
+    {
+      "id": 14,
+      "first_name": "Nico",
+      "last_name": "Stub",
+      "email": "nico.stub@example.com",
+      "phone": "555-0114",
+      "address": "1 Placeholder Plaza",
+      "city": "Demo Heights",
+      "postcode": "TEST-02",
+      "ssn": "900-14-0014",
+      "department": "Sales",
+      "title": "Marketing Manager"
+    },
+    {
+      "id": 15,
+      "first_name": "Ora",
+      "last_name": "Synthetic",
+      "email": "ora.synthetic@example.com",
+      "phone": "555-0115",
+      "address": "88 Sample Road",
+      "city": "Mockton",
+      "postcode": "99998",
+      "ssn": "900-15-0015",
+      "department": "Finance",
+      "title": "Developer"
+    },
+    {
+      "id": 16,
+      "first_name": "Pax",
+      "last_name": "Simulant",
+      "email": "pax.simulant@example.com",
+      "phone": "555-0116",
+      "address": "15 Fiction Court",
+      "city": "Placeholderville",
+      "postcode": "99999",
+      "ssn": "900-16-0016",
+      "department": "Support",
+      "title": "Sales Engineer"
+    },
+    {
+      "id": 17,
+      "first_name": "Quinn",
+      "last_name": "Trial",
+      "email": "quinn.trial@example.com",
+      "phone": "555-0117",
+      "address": "3 Prototype Way",
+      "city": "Dummyville",
+      "postcode": "00011",
+      "ssn": "900-17-0017",
+      "department": "Security",
+      "title": "QA Engineer"
+    },
+    {
+      "id": 18,
+      "first_name": "Rhea",
+      "last_name": "Proof",
+      "email": "rhea.proof@example.com",
+      "phone": "555-0118",
+      "address": "24 Stub Terrace",
+      "city": "Exampleburg",
+      "postcode": "00012",
+      "ssn": "900-18-0018",
+      "department": "Marketing",
+      "title": "Account Executive"
+    },
+    {
+      "id": 19,
+      "first_name": "Sol",
+      "last_name": "Control",
+      "email": "sol.control@example.com",
+      "phone": "555-0119",
+      "address": "9 Synthetic Blvd",
+      "city": "Fixture Falls",
+      "postcode": "00013",
+      "ssn": "900-19-0019",
+      "department": "Engineering",
+      "title": "Analyst"
+    },
+    {
+      "id": 20,
+      "first_name": "Tess",
+      "last_name": "Baseline",
+      "email": "tess.baseline@example.com",
+      "phone": "555-0120",
+      "address": "61 Trial Drive",
+      "city": "Sandbox City",
+      "postcode": "00014",
+      "ssn": "900-20-0020",
+      "department": "Sales",
+      "title": "Support Specialist"
+    }
+  ],
+  "credit_cards": [
+    {
+      "id": 1,
+      "employee_id": 1,
+      "card_type": "Visa",
+      "card_number": "4111111111111111",
+      "expiry": "12/29",
+      "cvv": "123"
+    },
+    {
+      "id": 2,
+      "employee_id": 2,
+      "card_type": "Visa",
+      "card_number": "4012888888881881",
+      "expiry": "06/30",
+      "cvv": "321"
+    },
+    {
+      "id": 3,
+      "employee_id": 4,
+      "card_type": "Mastercard",
+      "card_number": "5105105105105100",
+      "expiry": "03/30",
+      "cvv": "789"
+    },
+    {
+      "id": 4,
+      "employee_id": 5,
+      "card_type": "American Express",
+      "card_number": "378282246310005",
+      "expiry": "11/29",
+      "cvv": "1234"
+    },
+    {
+      "id": 5,
+      "employee_id": 7,
+      "card_type": "Visa",
+      "card_number": "4111111111111111",
+      "expiry": "12/29",
+      "cvv": "123"
+    },
+    {
+      "id": 6,
+      "employee_id": 8,
+      "card_type": "Visa",
+      "card_number": "4012888888881881",
+      "expiry": "06/30",
+      "cvv": "321"
+    },
+    {
+      "id": 7,
+      "employee_id": 10,
+      "card_type": "Mastercard",
+      "card_number": "5105105105105100",
+      "expiry": "03/30",
+      "cvv": "789"
+    },
+    {
+      "id": 8,
+      "employee_id": 11,
+      "card_type": "American Express",
+      "card_number": "378282246310005",
+      "expiry": "11/29",
+      "cvv": "1234"
+    },
+    {
+      "id": 9,
+      "employee_id": 13,
+      "card_type": "Visa",
+      "card_number": "4111111111111111",
+      "expiry": "12/29",
+      "cvv": "123"
+    },
+    {
+      "id": 10,
+      "employee_id": 14,
+      "card_type": "Visa",
+      "card_number": "4012888888881881",
+      "expiry": "06/30",
+      "cvv": "321"
+    },
+    {
+      "id": 11,
+      "employee_id": 16,
+      "card_type": "Mastercard",
+      "card_number": "5105105105105100",
+      "expiry": "03/30",
+      "cvv": "789"
+    },
+    {
+      "id": 12,
+      "employee_id": 17,
+      "card_type": "American Express",
+      "card_number": "378282246310005",
+      "expiry": "11/29",
+      "cvv": "1234"
+    },
+    {
+      "id": 13,
+      "employee_id": 19,
+      "card_type": "Visa",
+      "card_number": "4111111111111111",
+      "expiry": "12/29",
+      "cvv": "123"
+    },
+    {
+      "id": 14,
+      "employee_id": 20,
+      "card_type": "Visa",
+      "card_number": "4012888888881881",
+      "expiry": "06/30",
+      "cvv": "321"
+    }
+  ]
+}

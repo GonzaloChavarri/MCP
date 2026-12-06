@@ -1,0 +1,23 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "mcp-data",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-07-02",
+  "compatibility_flags": ["nodejs_compat"],
+  "routes": [
+    { "pattern": "data.chavarri.org", "custom_domain": true }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "mcp-test-data",
+      "database_id": "f229fa5d-26cd-4a41-bf91-bbea553aba95"
+    }
+  ],
+  "r2_buckets": [
+    { "binding": "FILES", "bucket_name": "mcp-test-data-files" }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
